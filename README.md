@@ -2,6 +2,8 @@
 
 This repository contains a minimal task that reproduces an issue where environment variables defined in `task.toml` are not loaded when using the `--extra-docker-compose` flag.
 
+Issue Link: https://github.com/harbor-framework/harbor/issues/2202
+
 ## Files
 
 - `tasks/hello_world` — minimal task. `solution/solve.sh` contains a single line: `env | grep MY_ENV > /app/env.txt`.
