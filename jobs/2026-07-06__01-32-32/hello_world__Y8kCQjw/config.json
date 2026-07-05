@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "tasks/hello_world",
+        "source": "tasks"
+    },
+    "trial_name": "hello_world__Y8kCQjw",
+    "trials_dir": "jobs/2026-07-06__01-32-32",
+    "job_id": "09bc56bd-4ae7-4fd9-bcb6-872c1822adef"
+}

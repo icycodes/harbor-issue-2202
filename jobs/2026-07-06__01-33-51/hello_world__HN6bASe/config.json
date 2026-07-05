@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/hello_world",
+        "source": "tasks"
+    },
+    "trial_name": "hello_world__HN6bASe",
+    "trials_dir": "jobs/2026-07-06__01-33-51",
+    "environment": {
+        "type": "docker",
+        "extra_docker_compose": [
+            "docker-compose.yaml"
+        ]
+    },
+    "job_id": "5aec0ef6-5ff0-4dc4-93f2-f014bec38ec2"
+}
