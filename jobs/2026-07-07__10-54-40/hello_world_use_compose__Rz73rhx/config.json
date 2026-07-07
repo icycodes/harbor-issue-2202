@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "tasks/hello_world_use_compose",
+        "source": "tasks"
+    },
+    "trial_name": "hello_world_use_compose__Rz73rhx",
+    "trials_dir": "jobs/2026-07-07__10-54-40",
+    "job_id": "c94a440f-7b4e-44f7-9d1d-bc812d4eb83d"
+}
