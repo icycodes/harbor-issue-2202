@@ -1,0 +1,6 @@
+HOSTNAME=cfb37a86ef8d
+PWD=/app
+HOME=/root
+SHLVL=1
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+_=/usr/bin/env
