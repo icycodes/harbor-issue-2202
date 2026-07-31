@@ -1,5 +1,9 @@
 # Test Harbor: task.toml environment variables not loaded with `--extra-docker-compose`
 
+**UPDATE**: This issue has been resolved in v0.19.0.
+
+---
+
 This repository contains a minimal task that reproduces an issue where environment variables defined in `task.toml` are not loaded when using the `--extra-docker-compose` flag.
 
 Issue Link: https://github.com/harbor-framework/harbor/issues/2202
